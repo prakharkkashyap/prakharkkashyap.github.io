@@ -13,7 +13,7 @@ header{height:88px;border-bottom:1px solid var(--line);gap:30px}
 .logo{width:48px;color:var(--blue);display:flex}
 nav{margin-left:auto;gap:clamp(20px,3.3vw,64px)}
 nav,.links,.section-head a,.foot{font-size:16px;font-weight:500;letter-spacing:-.035em}
-.micro,small,sup{font:500 12px/1.45 'SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:.065em;text-transform:uppercase}
+.micro{font:500 12px/1.45 'SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:.065em;text-transform:uppercase}
 time{margin-left:10px;color:var(--muted)}
 .hero{display:grid;grid-template-columns:43% 57%;align-items:center;min-height:clamp(590px,75svh,950px);padding:clamp(60px,6vw,110px) 0;position:relative}
 .intro{z-index:1;pointer-events:none}.intro a{pointer-events:auto}
@@ -21,7 +21,7 @@ time{margin-left:10px;color:var(--muted)}
 .role:before{content:'';width:8px;height:8px;background:currentColor;border-radius:50%}
 h1,h2,.lead{font-family:var(--serif);font-weight:400}
 h1{font-size:clamp(88px,10.35vw,181px);letter-spacing:-.078em;line-height:.83;margin:34px 0 32px -.045em}
-h1 em{letter-spacing:-.081em}h1 span,sup,small{color:var(--blue)}
+h1 em{letter-spacing:-.081em}h1 span{color:var(--blue)}
 .intro p{max-width:23em;font-size:clamp(18px,1.48vw,25px);line-height:1.4;letter-spacing:-.033em}
 .links{gap:30px;margin-top:32px}
 .cta{background:var(--blue);color:white;border-radius:99px;padding:13px 22px;display:flex;gap:24px;align-items:center;transition:background .2s}
@@ -35,10 +35,10 @@ button:hover{background:var(--ink);color:white}
 section:not(.hero){border-top:1px solid var(--ink)}
 .section-head{justify-content:space-between;padding:36px 0 46px}
 h2{font-size:clamp(48px,5.6vw,105px);letter-spacing:-.065em;line-height:1}
-sup{vertical-align:top;margin-left:14px;position:relative;top:.7em}
-.features{display:grid;grid-template-columns:1fr 1fr;gap:3.5vw;margin-bottom:60px}
-.poster{display:block;overflow:hidden;margin-bottom:26px}
-.trace{background:#111b39}.stream{background:var(--blue)}
+
+.features{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:start}
+.poster{display:block;overflow:hidden}
+.trace{background:#111b39}
 .poster svg{display:block;width:100%;transition:transform .6s cubic-bezier(.2,.7,.1,1)}
 .poster:hover svg{transform:scale(1.065)}
 .trace:hover .dash{animation:flow 1s linear infinite}
@@ -46,16 +46,15 @@ sup{vertical-align:top;margin-left:14px;position:relative;top:.7em}
 article .micro,.bio .micro{color:var(--blue)}
 article h3{font-size:clamp(32px,3.2vw,60px);font-weight:500;line-height:1.12;letter-spacing:-.055em;margin:12px 0}
 article p,.bio p:not(.lead){color:var(--muted);letter-spacing:-.016em;max-width:58ch}
+.result{margin-top:14px}
+.benchmark{display:inline-block;margin-top:12px;font-size:16px;color:var(--blue)}
 details{margin-top:18px}
 summary{cursor:pointer;list-style:none;font-size:16px;letter-spacing:-.02em;width:fit-content}
 summary::-webkit-details-marker{display:none}
 summary:before{content:'+ ';color:var(--blue)}
 details[open] summary:before{content:'− '}
 details p{margin-top:12px}
-.project{display:grid;grid-template-columns:7% 37% 1fr auto;align-items:center;border-top:1px solid var(--line);padding:26px 0}
-.project strong{font-size:clamp(25px,2.4vw,44px);font-weight:400;letter-spacing:-.05em}
-.project span{color:var(--muted);font-size:16px;letter-spacing:-.02em}
-.project i{font:28px Arial}
+
 .bio{margin-top:88px;padding:76px 0 105px;display:grid;grid-template-columns:44% 1fr}
 .lead{font-size:clamp(32px,3.4vw,65px);line-height:1.08;letter-spacing:-.048em}
 .bio p{margin-bottom:20px}
@@ -69,8 +68,9 @@ footer h2{font-size:min(12vw,205px);margin:35px 0}
 .foot a:last-child{margin-left:auto}
 footer a:hover{color:white;text-decoration:underline;text-underline-offset:.2em}
 @media(max-width:900px){
+.features{grid-template-columns:1fr;gap:24px}
 .location time{display:none}
-.project{grid-template-columns:7% 40% 1fr auto;gap:8px}
+
 .hero{grid-template-columns:48% 52%}
 figure{height:85%}
 .bio{grid-template-columns:36% 1fr}
@@ -84,14 +84,13 @@ h1{font-size:min(21.6vw,115px);margin:24px 0}
 .links{margin-top:22px;gap:24px}.cta{padding:11px 19px}
 figure{height:clamp(235px,67vw,365px);margin:8px -4% 0}
 canvas{height:92%}
-.micro,small,sup{font-size:10px}
+.micro{font-size:10px}
 figcaption{bottom:-6px;right:4%}
 .section-head{padding:24px 0;align-items:baseline;gap:8px}
-h2{font-size:9vw}sup{margin-left:6px;top:.3em}.section-head a{font-size:13px;white-space:nowrap}
+h2{font-size:9vw}.section-head a{font-size:13px;white-space:nowrap}
 .features,.bio{grid-template-columns:1fr;gap:40px}
-.features{margin-bottom:34px}.poster{margin-bottom:17px}
-.project{grid-template-columns:26px 1fr 24px;gap:4px;padding:20px 0}
-.project span{grid-column:2;font-size:15px}.project i{grid-area:1/3}
+.features{gap:24px}
+
 .bio{margin-top:44px;padding:36px 0 56px;gap:24px}
 .direct{align-items:start;flex-direction:column;gap:12px}
 footer{padding:44px 0 25px}footer h2{font-size:15vw;margin:30px 0}
