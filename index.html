@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prakhar Kumar Kashyap — Data Engineer</title>
+<meta name="description" content="Data engineer at Tredence in Bengaluru. Projects in distributed systems, applied AI and web development, including Tracewell and StreamForge.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='12' fill='%23ff663d'/%3E%3Cpath d='M12 16l13 13-13 13m18 0h16' stroke='black' fill='none' stroke-width='6'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1c1b18;--paper:#faf6e9;--orange:#ff673e;--edge:clamp(22px,6vw,125px);--row:clamp(85px,12.6svh,158px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px Arial,Helvetica,sans-serif}
+body:after{content:'';position:fixed;inset:0;pointer-events:none;z-index:5;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath d='M0 0h160v160H0z' filter='url(%23n)' opacity='.105'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+a,button{color:inherit;font:inherit;cursor:pointer}a{text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button{background:none;border:none;padding:0}
+header,nav,.brand,.location,.row,.links{display:flex;align-items:center}
+header{justify-content:space-between;padding:0 var(--edge);height:clamp(70px,10svh,105px);border-bottom:1.6px solid}
+.brand{gap:10px;font-size:26px;letter-spacing:-2px;font-weight:1000}
+.brand svg{width:39px;transition:transform .4s}.brand:hover svg{transform:rotate(90deg)}
+nav{gap:clamp(16px,2.6vw,48px);font-size:16px;font-weight:600;letter-spacing:-.5px}
+.location,small,.num,.meta{font:600 13px/1.4 'Courier New',monospace;text-transform:uppercase;letter-spacing:.045em}
+.location{gap:12px}.dot{width:9px;height:9px;background:#42ad64;border:1px solid;border-radius:100%}
+.hero{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;padding:30px var(--edge) 50px;min-height:calc(100svh - clamp(70px,10svh,105px) - 3 * var(--row) + 24px);overflow:hidden;background:radial-gradient(#80796144 .85px,transparent 1px) 0 0 /18px 18px}
+h1,h2,h3,p{margin:0}
+h1{font-size:min(11.7vw,16svh);line-height:.82;letter-spacing:-.088em;margin-left:-.056em;font-weight:750}
+h1 i{color:var(--orange);font-style:normal}
+.intro p{margin-top:clamp(24px,4svh,52px);font-size:clamp(18px,1.8vw,31px);line-height:1.24;letter-spacing:-.045em}
+.intro b{position:relative;white-space:nowrap}
+.intro b:after{content:'';position:absolute;left:0;bottom:-4px;width:100%;height:6px;background:var(--orange);clip-path:polygon(0 40%,85% 0,100% 35%,3% 100%)}
+.art{width:min(40vw,54svh);margin-right:3%;transform:rotate(5deg);transition:transform .4s;filter:drop-shadow(1px 5px 2px #35281930)}
+.art:hover{transform:rotate(-3deg) translateY(-5px)}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+@keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.05)}}
+details{position:relative;background:var(--c);border-top:2px solid;border-radius:24px 24px 0 0;margin-top:-24px;padding-bottom:24px;box-shadow:0 -4px 9px #211e1512}
+details:last-child{padding-bottom:0}
+summary{list-style:none;cursor:pointer;position:relative;display:flex;align-items:center;gap:3vw;padding:0 var(--edge);height:var(--row);user-select:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:'';width:15%;height:20px;position:absolute;bottom:100%;right:var(--tab);background:var(--c);border:2px solid;border-bottom:0;border-radius:16px 16px 0 0;transform:skewX(30deg)}
+summary strong{font-size:min(5vw,7.9svh);letter-spacing:-.07em;font-weight:700;transition:transform .25s}
+summary:hover strong{transform:translateX(9px)}
+.num{align-self:center;border:1.5px solid;border-radius:50%;padding:6px 11px;transform:rotate(-10deg)}
+.plus{margin-left:auto;width:clamp(36px,4vw,68px);aspect-ratio:1;border:2px solid;border-radius:50%;display:grid;place-items:center;transition:.3s}
+.plus:before,.plus:after{content:'';grid-area:1/1;width:48%;height:2px;background:currentColor}.plus:after{transform:rotate(90deg)}
+[open] .plus{transform:rotate(45deg)}summary:hover .plus,[open] .plus{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.panel{padding:0 var(--edge) 60px;animation:reveal .35s ease-out}
+@keyframes reveal{from{opacity:0;transform:translateY(-12px)}}
+.row{border-top:1.5px solid;display:grid;grid-template-columns:32% 1fr auto;gap:4vw;padding:34px 0;align-items:start}
+h3{font-size:clamp(27px,3.1vw,70px);letter-spacing:-.065em;line-height:1.02}
+.row p,.contact p{max-width:60ch;line-height:1.45;letter-spacing:-.02em}
+small{display:block;margin-top:12px}
+.row a,.links a,.links button{white-space:nowrap;border-bottom:1.5px solid;padding-bottom:4px;font-weight:600}
+.links{gap:26px;flex-wrap:wrap;margin-top:35px}
+.contact{border-top:1.5px solid;padding-top:32px}
+.email{display:inline-block;font-size:clamp(22px,6vw,110px);letter-spacing:-.065em;margin:22px 0 0;font-weight:bold}
+:focus-visible{outline:3px dashed #3122a5;outline-offset:-3px}
+@media(max-width:760px){
+:root{--row:clamp(76px,10svh,100px)}
+header{height:68px}nav{font-size:14px}.location{display:none}.brand{font-size:21px}.brand svg{width:30px}
+.hero{min-height:calc(100svh - 68px - 3 * var(--row) + 16px);flex-direction:column;padding:35px var(--edge) 44px;justify-content:center;gap:12px}
+.intro{width:100%}h1{font-size:min(21vw,11svh)}.intro p{font-size:clamp(17px,4.5vw,23px);margin-top:18px}
+.art{width:min(66vw,31svh);margin:0 3% 0 auto}
+summary strong{font-size:clamp(29px,8.6vw,55px)}summary{gap:14px}.num{font-size:11px;padding:4px 7px}
+details{border-radius:16px 16px 0 0;margin-top:-16px;padding-bottom:16px}
+summary:before{height:13px;width:18%;border-radius:10px 10px 0 0}
+.row{grid-template-columns:1fr;gap:16px;padding:25px 0}.row a{justify-self:start}.panel{font-size:16px;padding-bottom:42px}small{font-size:12px;margin-top:7px}.email{font-size:7vw}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 1v42M1 22h42M7 7l30 30M7 37L37 7" stroke="#ff6035" stroke-width="8"/></svg>PKK</div>
+<div class="location"><span class="dot"></span>Bengaluru, IN <time></time></div>
+<nav><a href="https://github.com/prakharkkashyap">GitHub ↗</a><a href="https://www.linkedin.com/in/prakharkumarkashyap/">LinkedIn ↗</a></nav>
+</header>
+<main>
+<section class="hero">
+<div class="intro"><h1 aria-label="Prakhar Kumar Kashyap">Prakhar<br>Kashyap<i>.</i></h1>
+<p><b>Data Engineer</b> at Tredence.<br>I build data pipelines and AI tools.</p></div>
+<svg class="art" viewBox="0 0 470 360" role="img" aria-label="Smiling vintage computer with a mint-green screen and a coiled mouse cable">
+<defs>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#221f1a"/></pattern>
+<pattern id="keys" width="17" height="12" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="14" height="9" fill="#fff9e4" stroke="#201f1c" stroke-width="2" rx="2"/></pattern>
+<g id="star"><path d="M0 -30Q4 -3 23 0Q3 4 0 30Q-4 4 -23 0Q-3 -4 0 -30Z" fill="#ffcd38"/></g>
+<g id="pc" stroke="#1c1b18" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M232 238C372 280 435 161 453 222S361 246 394 302" stroke-width="7" fill="none"/>
+<path d="M103 243L277 214L371 244L220 285Z" fill="#1c1b18"/>
+<g transform="translate(108 53) skewY(-8)">
+<path d="M8 20L66 2Q74 0 86 4L224 36Q246 41 245 62V211Q245 226 231 230L182 242Z" fill="#bdb5a0"/>
+<path d="M187 67L245 50V216L187 241Z" fill="url(#dots)" stroke="none"/>
+<rect y="20" width="195" height="220" rx="15" fill="#fff7da"/>
+<rect x="16" y="36" width="163" height="133" rx="21" fill="#ada594"/>
+<rect x="23" y="43" width="149" height="118" rx="19" fill="#20201e"/>
+<rect x="30" y="50" width="135" height="103" rx="18" fill="#83eabd" stroke="none"/>
+<path d="M40 75Q39 59 56 59M145 144Q157 145 157 130" fill="none" stroke="#dcffe1"/>
+<g class="eye" fill="#1c1b18"><ellipse cx="77" cy="90" rx="5" ry="14"/><ellipse cx="118" cy="90" rx="5" ry="14"/></g>
+<path d="M65 116Q96 151 131 115" fill="none" stroke-width="6"/>
+<path d="M49 108l-4 6m12-6-4 6m87-6-4 6m12-6-4 6" stroke="#ff683f" stroke-width="3"/>
+<rect x="89" y="189" width="86" height="9" rx="4" fill="#1c1b18"/>
+<rect x="18" y="185" width="29" height="28" rx="5" fill="#ff673e"/>
+<path d="M25 193l6 6-6 6m9 0h6" stroke-width="3" fill="none"/>
+<path d="M144 212h21M211 87v43m9-46v43m9-46v43" stroke-width="5"/>
+</g>
+<g transform="matrix(1 -.14 -.63 .8 95 282)">
+<rect y="12" width="218" height="67" rx="7" fill="#a9a290"/>
+<rect width="218" height="67" rx="7" fill="#fff6db"/>
+<rect x="8" y="8" width="202" height="48" fill="url(#keys)" stroke-width="2"/>
+<rect x="59" y="44" width="100" height="12" rx="3" fill="#ffcf41" stroke-width="2.5"/>
+</g>
+<g transform="rotate(-17 387 300)"><rect x="357" y="269" width="60" height="69" rx="26" fill="#aaa18e"/><rect x="357" y="263" width="60" height="65" rx="26" fill="#fff7da"/><path d="M358 289h58m-29 0v-25"/></g>
+<use href="#star" x="54" y="132"/><use href="#star" transform="translate(398 128) scale(.7)"/><use href="#star" transform="translate(84 184) scale(.5)"/>
+<path d="M66 67L45 49m42 5L79 25M50 85L22 82" stroke-width="7" stroke="#ff6035"/>
+</g>
+</defs>
+<filter id="outline" x="-10%" y="-10%" width="120%" height="120%"><feMorphology in="SourceAlpha" operator="dilate" radius="7"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/><feBlend in="SourceGraphic"/></filter>
+<use href="#pc" filter="url(#outline)"/>
+</svg>
+</section>
+<details id="projects" style="--c:#bca9fa;--tab:11%">
+<summary><span class="num">01</span><strong>Projects</strong><span class="plus"></span></summary>
+<div class="panel">
+<article class="row"><div><h3>Tracewell</h3><small>Python · SQLite FTS5 · LLM APIs</small></div><p>Which service actually broke? I built Tracewell to follow failed requests across five services and check each AI-generated explanation against the recorded traces. In 100 simulated incidents, adding service dependencies to error timing identified the right culprit first in 90 cases, up from 50.</p><a href="https://github.com/prakharkkashyap/tracewell">View code ↗</a></article>
+<article class="row"><div><h3>StreamForge</h3><small>Kafka · Python · Docker Compose</small></div><p>I wanted to see what happens to an order between a producer and a consumer. StreamForge sends JSON events through Kafka and shows where each one lands, down to the partition and offset. Four tests check the data before it leaves the producer.</p><a href="https://github.com/prakharkkashyap/streamforge">View code ↗</a></article>
+<article class="row"><div><h3>AI Mock Interview</h3><small>FastAPI · React · Node.js</small></div><p>Paste a job description and practice answering questions out loud. The app transcribes each response and pairs it with the original question for feedback.</p><a href="https://github.com/prakharkkashyap/AI-Mock-Interview">View code ↗</a></article>
+<article class="row"><div><h3>NextTube</h3><small>Next.js · Prisma · MongoDB</small></div><p>A video streaming app with personalized recommendations. I built the sign-in flow with NextAuth and reduced data retrieval latency by 35% by tuning the database queries.</p><a href="https://github.com/prakharkkashyap/NEXT-TUBE">View code ↗</a></article>
+<article class="row"><div><h3>Intelli Note</h3><small>React · Node.js · MongoDB</small></div><p>A note editor that suggests changes as you write. I connected the React editor to a Node.js API so you can save a draft and pick it up later.</p><a href="https://github.com/prakharkkashyap/AI_NOTES">View code ↗</a></article>
+</div></details>
+<details id="experience" style="--c:#a7dfbb;--tab:34%">
+<summary><span class="num">02</span><strong>Experience</strong><span class="plus"></span></summary>
+<div class="panel">
+<article class="row"><div><h3>Tredence</h3><small>Data Engineer · Bengaluru</small></div><p>I write PySpark jobs on Databricks to bring SAP and Oracle data into Azure Data Lake Storage. I use Airflow to schedule those jobs and flag stale or incomplete loads before teams use them. I also build incremental API integrations that handle pagination and rate limits.</p><small>Mar 2025 – Present</small></article>
+<article class="row"><div><h3>Arahas</h3><small>Project Intern · Gurugram</small></div><p>I automated recurring reports with SQL and Power BI, cutting manual reporting work by 40%. I built dashboards so teams could explore the numbers behind each report.</p><small>Dec 2023 – Jan 2024</small></article>
+<article class="row"><div><h3>VIT Vellore</h3><small>Education</small></div><p>B.Tech in Information Technology, with coursework in distributed computing, algorithms and artificial intelligence. I graduated with an 8.44/10 CGPA.</p><small>2021 – 2025</small></article>
+<article class="row"><h3>Credentials</h3><p>AWS Certified Solutions Architect – Associate<br>AWS Certified Cloud Practitioner<br>McKinsey.org Forward Program</p></article>
+</div></details>
+<details id="contact" style="--c:#ff9166;--tab:57%">
+<summary><span class="num">03</span><strong>Contact</strong><span class="plus"></span></summary>
+<div class="panel contact-wrap"><div class="contact"><p>I’m Prakhar Kumar Kashyap, based in Bengaluru, India. Have a question about one of my projects or an engineering role in mind?</p>
+<a class="email" href="mailto:prakharforcs@gmail.com">prakharforcs@gmail.com ↗</a>
+<div class="links"><button id="copy" aria-live="polite">Copy email</button><a href="https://github.com/prakharkkashyap">GitHub ↗</a><a href="https://www.linkedin.com/in/prakharkumarkashyap/">LinkedIn ↗</a></div></div></div>
+</details>
+</main>
+<script>
+const clock = document.querySelector('time')
+const india = new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',timeStyle:'medium'})
+function tick(){clock.textContent = india.format(new Date())+' IST'}
+tick()
+setInterval(tick,1000)
+const folders = [...document.querySelectorAll('details')]
+const motion = matchMedia('(prefers-reduced-motion: reduce)')
+function reveal(folder){
+  folders.forEach(item=>{item.open = item===folder})
+  requestAnimationFrame(()=>folder.scrollIntoView({behavior:motion.matches?'instant':'smooth',block:'start'}))
+}
+folders.forEach(folder=>folder.querySelector('summary').addEventListener('click',event=>{
+  event.preventDefault()
+  if(folder.open){
+    folder.open=false
+    history.replaceState(null,'',location.pathname+location.search)
+  } else {
+    reveal(folder)
+    history.replaceState(null,'','#'+folder.id)
+  }
+}))
+const linked=folders.find(folder=>'#'+folder.id===location.hash)
+if(linked)reveal(linked)
+const copy=document.querySelector('#copy')
+copy.onclick=async()=>{
+  try {
+    await navigator.clipboard.writeText('prakharforcs@gmail.com')
+    copy.textContent='Copied!'
+    setTimeout(()=>copy.textContent='Copy email',1800)
+  } catch {
+    const range=document.createRange()
+    range.setStart(document.querySelector('.email').firstChild,0)
+    range.setEnd(document.querySelector('.email').firstChild,'prakharforcs@gmail.com'.length)
+    getSelection().removeAllRanges()
+    getSelection().addRange(range)
+    copy.textContent='Email selected'
+  }
+}
+</script>
+</body></html>
