@@ -97,3 +97,6 @@ footer{padding:44px 0 25px}footer h2{font-size:15vw;margin:30px 0}
 .foot{margin-top:60px;gap:20px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+.features + .features {margin-top:48px;padding-top:48px;border-top:1px solid var(--line)}
+.resources {display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:20px;font-size:16px;color:var(--blue)}
+.resources a:hover {text-decoration:underline;text-underline-offset:4px}
